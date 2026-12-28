@@ -1,11 +1,11 @@
 {
-  "VERSION_NAME": "1.0.2",
-  "VERSION_CODE": 10002,
+  "VERSION_NAME": "1.0.3",
+  "VERSION_CODE": 10003,
   "WEBSITE_URL": "https://github.com/trick0xc/updattt",
   "PRIMARY_PACKAGE": "https://github.com/trick0xc/updattt/releases/latest/download/trick.apk",
   "SECONDARY_PACKAGE": "https://github.com/trick0xc/updattt/releases/latest/download/trick.apk",
   "CHANGELOG": [
-    "WA TRK 1.0.2",
-    "Beta settings: +7 props ocultas"
+    "WA TRK 1.0.3",
+    "Beta settings: opcao Unlock WhatsApp Plus (ab props aura_* + simulacao WA+)"
   ]
 }
