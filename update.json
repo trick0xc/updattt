@@ -1,12 +1,12 @@
 {
-  "VERSION_NAME": "1.0.1",
-  "VERSION_CODE": 10001,
+  "VERSION_NAME": "1.0.2",
+  "VERSION_CODE": 10002,
   "WEBSITE_URL": "https://github.com/trick0xc/updattt",
   "PRIMARY_PACKAGE": "https://github.com/trick0xc/updattt/releases/latest/download/trick.apk",
   "SECONDARY_PACKAGE": "https://github.com/trick0xc/updattt/releases/latest/download/trick.apk",
   "CHANGELOG": [
-    "WA TRK 1.0.1 (base WhatsApp 2.26.49.97)",
-    "Novo estilo do dex (trk.*)",
-    "Removido Disable calls and video calls"
+    "WA TRK 1.0.2",
+    "Beta settings: +7 props ocultas",
+    "Crash report: e-mail dwordunion@gmail.com, WA TRK Crashed"
   ]
 }
