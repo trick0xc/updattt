@@ -1,6 +1,6 @@
 # updattt - updates do trick
 
-Repositório do updater do app **WhatsApp Normal by trick** (`com.whatsapp.trick`).
+Repositório do updater do app **WA TRK** (`com.whatsapp.trick`).
 O app lê o `update.json` (branch `main`) e compara o `VERSION_CODE` com a versão atual (35000 = 3.50.0).
 
 ## Como funciona no app
